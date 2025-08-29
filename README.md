@@ -1,70 +1,94 @@
-# Getting Started with Create React App
+# MediCare (React + MUI + React Router)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+แอปเดโม่สำหรับค้นหาแพทย์ ดูรายละเอียด จองนัด และดู “นัดของฉัน”  
+เทคโนโลยีหลัก: **React 19**, **React Router v6**, **Material UI v7**, **Jest/RTL**, **json-server**
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## สเปกที่แนะนำ
 
-### `npm start`
+- Node.js ≥ 18 (LTS แนะนำ 18/20)
+- npm ≥ 9
+- ระบบทดสอบ: Jest + React Testing Library
+- Mock API: json-server (ผ่าน `server.js` และ `db.json`)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## โครงสร้างเส้นทาง (Routes)
 
-### `npm test`
+- `/login` — หน้าล็อกอิน (เดโม่ผู้ใช้: **test** / **1234**)
+- `/` — หน้า Home (**ต้องล็อกอิน**)
+- `/doctors` — ค้นหาแพทย์ (พิมพ์ keyword / เลือก category)
+- `/doctors/:id` — รายละเอียดแพทย์ + เลือก slot เพื่อนำไปจอง
+- `/appointments` — จองนัด (ถ้ามาจากหน้าแพทย์ จะเติม `doctorId/doctorName` ให้อัตโนมัติ)
+- `/my-appointments` — รายการนัดของฉัน (**ดูอย่างเดียว** ไม่มีปุ่มจอง)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+> เส้นทางทั้งหมด (ยกเว้น `/login`) อยู่ใต้ `<ProtectedRoute>` ต้องมี `token` ใน `localStorage` จึงเข้าถึงได้
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## ติดตั้ง & รันในโหมดพัฒนา (Development)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+# 1) ติดตั้งแพ็กเกจ
+npm install
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+# 2) เปิด Mock API (หน้าต่าง/แท็บเทอร์มินัลที่ 1)
+npm run mock
+# API จะอยู่ที่ http://localhost:3001
 
-### `npm run eject`
+# 3) เปิดเว็บ (หน้าต่าง/แท็บเทอร์มินัลที่ 2)
+npm start
+# UI จะอยู่ที่ http://localhost:3000
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+REACT_APP_API_BASE=http://localhost:3001
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+# รัน dev UI
+npm start
 
-## Learn More
+# รัน mock API (json-server ผ่าน server.js)
+npm run mock
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+# รันทดสอบแบบโต้ตอบ (watch)
+npm test
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+# รันทดสอบ + สรุป coverage (ไม่ watch)
+npm test -- --coverage --watchAll=false
 
-### Code Splitting
+# ล้างแคชของ jest
+npm test -- --clearCache
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+# สร้าง production build
+npm run build
 
-### Analyzing the Bundle Size
+# เสิร์ฟ production build แบบโลคัลพอร์ต 3000
+npx serve -s build -l 3000
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
 
-### Making a Progressive Web App
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+src/
+  App.js                      # กำหนด Router (Public/Protected)
+  index.js                    # จุดเริ่ม React
+  theme.js                    # (ถ้ามี) ธีม MUI
+  setupTests.js               # ตั้งค่า Jest/RTL (stub alert ฯลฯ)
+  components/
+    AppShell.jsx              # Layout + Navbar + Drawer + <Outlet />
+    ProtectedRoute.jsx        # เช็ค token ใน localStorage
+  pages/
+    HomePage.jsx
+    DoctorSearchPage.jsx
+    DoctorDetailPage.jsx
+    AppointmentPage.jsx       # จองนัด + แสดงนัดของผู้ใช้
+    MyAppointmentsPage.jsx    # แสดงนัดอย่างเดียว (ไม่มีปุ่มจอง)
+    LoginPage.jsx
+  services/
+    api.js                    # ฟังก์ชันเรียก Mock API
+server.js                     # json-server config (+ endpoint /login)
+db.json                       # ข้อมูลจำลอง
 
-### Advanced Configuration
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
 
-### Deployment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
 
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)

@@ -1,0 +1,354 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "test",
+      "password": "1234",
+      "token": "abcd1234"
+    }
+  ],
+  "doctors": [
+    {
+      "id": 1,
+      "name": "นพ. กิตติ วรรณลา",
+      "specialty": "อายุรแพทย์",
+      "category": "internal",
+      "hospital": "MediCare Hospital",
+      "experienceYears": 12,
+      "languages": [
+        "ไทย",
+        "English"
+      ],
+      "rating": 4.6,
+      "fee": 600,
+      "bio": "เชี่ยวชาญโรคเบาหวาน ความดัน ไขมันในเลือด วิเคราะห์ผลตรวจละเอียด",
+      "boardCertifications": [
+        "วุฒิบัตรอายุรแพทย์ (Thai Board of Internal Medicine)"
+      ],
+      "license": {
+        "issuer": "แพทยสภา",
+        "status": "ข้อมูลทดสอบ (mock)",
+        "proofUrl": null
+      },
+      "availableSlots": [
+        "2025-08-29 09:00",
+        "2025-08-29 14:00",
+        "2025-08-30 10:30"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "พญ. ศิรินภา สุขใจ",
+      "specialty": "จักษุแพทย์",
+      "category": "ophthalmology",
+      "hospital": "Eye Care Center",
+      "experienceYears": 9,
+      "languages": [
+        "ไทย"
+      ],
+      "rating": 4.8,
+      "fee": 700,
+      "bio": "รักษา/ผ่าตัดโรคต้อกระจก แห้งตา สายตาผิดปกติ แนะนำเลนส์ที่เหมาะสม",
+      "boardCertifications": [
+        "วุฒิบัตรจักษุวิทยา (RCOPT)"
+      ],
+      "license": {
+        "issuer": "แพทยสภา",
+        "status": "ข้อมูลทดสอบ (mock)",
+        "proofUrl": null
+      },
+      "availableSlots": [
+        "2025-08-29 11:00",
+        "2025-08-31 15:00"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "นพ. ภานุวัฒน์ ใจดี",
+      "specialty": "จิตแพทย์",
+      "category": "psychiatry",
+      "hospital": "MediCare Mind Clinic",
+      "experienceYears": 7,
+      "languages": [
+        "ไทย",
+        "English"
+      ],
+      "rating": 4.7,
+      "fee": 900,
+      "bio": "ถนัดภาวะวิตกกังวล ซึมเศร้า ปรับตัวหลังเหตุการณ์เครียด จิตบำบัดรายบุคคล",
+      "boardCertifications": [
+        "วุฒิบัตรจิตเวชศาสตร์ (Thai Board of Psychiatry)"
+      ],
+      "license": {
+        "issuer": "แพทยสภา",
+        "status": "ข้อมูลทดสอบ (mock)",
+        "proofUrl": null
+      },
+      "availableSlots": [
+        "2025-08-30 09:30",
+        "2025-08-30 13:30",
+        "2025-09-01 16:00"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Dr. Sriprapa Hemachayati",
+      "specialty": "อายุรแพทย์",
+      "category": "internal",
+      "hospital": "Bumrungrad International Hospital",
+      "experienceYears": null,
+      "languages": [
+        "ไทย",
+        "English"
+      ],
+      "rating": 4.5,
+      "fee": 750,
+      "bio": "อายุรแพทย์ วุฒิบัตรอายุรแพทย์ (Thai Board of Internal Medicine)",
+      "boardCertifications": [
+        "Diploma of the Thai Board of Internal Medicine (1986)"
+      ],
+      "license": {
+        "issuer": "แพทยสภา",
+        "status": "ตรวจสอบได้",
+        "proofUrl": null
+      },
+      "availableSlots": []
+    },
+    {
+      "id": 5,
+      "name": "Dr. Wiwat Wongsirisak",
+      "specialty": "อายุรแพทย์",
+      "category": "internal",
+      "hospital": "Bumrungrad International Hospital",
+      "experienceYears": null,
+      "languages": [
+        "ไทย",
+        "English"
+      ],
+      "rating": 4.7,
+      "fee": 600,
+      "bio": "อายุรแพทย์ วุฒิบัตรอายุรแพทย์ไทย",
+      "boardCertifications": [
+        "Diploma of the Thai Board of Internal Medicine (1985)"
+      ],
+      "license": {
+        "issuer": "แพทยสภา",
+        "status": "ตรวจสอบได้",
+        "proofUrl": null
+      },
+      "availableSlots": []
+    },
+    {
+      "id": 6,
+      "name": "Dr. Anuwat Keerasuntonpong",
+      "specialty": "อายุรแพทย์ (โรคติดเชื้อ)",
+      "category": "internal",
+      "hospital": "Bumrungrad International Hospital",
+      "experienceYears": null,
+      "languages": [
+        "ไทย",
+        "English"
+      ],
+      "rating": 5,
+      "fee": 900,
+      "bio": "อายุรแพทย์และโรคติดเชื้อ (Thai Subboard of Infectious Disease)",
+      "boardCertifications": [
+        "Diplomate, American Board of Internal Medicine",
+        "Diplomate, American Board of Infectious Disease",
+        "Diploma of the Thai Board of Internal Medicine",
+        "Diploma of the Thai Subboard of Infectious Disease"
+      ],
+      "license": {
+        "issuer": "แพทยสภา",
+        "status": "ตรวจสอบได้",
+        "proofUrl": null
+      },
+      "availableSlots": []
+    },
+    {
+      "id": 7,
+      "name": "Assoc. Prof. Dr. Nattachai Srisawat",
+      "specialty": "อายุรแพทย์ (โรคไต/ไอซียู)",
+      "category": "internal",
+      "hospital": "Bumrungrad International Hospital",
+      "experienceYears": null,
+      "languages": [
+        "ไทย",
+        "English"
+      ],
+      "rating": 4.8,
+      "fee": 800,
+      "bio": "เชี่ยวชาญโรคไตและเวชบำบัดวิกฤต",
+      "boardCertifications": [
+        "Internal Medicine",
+        "Nephrology",
+        "Critical Care"
+      ],
+      "license": {
+        "issuer": "แพทยสภา",
+        "status": "ตรวจสอบได้",
+        "proofUrl": null
+      },
+      "availableSlots": []
+    },
+    {
+      "id": 8,
+      "name": "Dr. Intira Sukpen",
+      "specialty": "จักษุแพทย์ (จอตา/วุ้นตา)",
+      "category": "ophthalmology",
+      "hospital": "Bangkok Hospital Headquarters",
+      "experienceYears": null,
+      "languages": [
+        "ไทย",
+        "English"
+      ],
+      "rating": 4.9,
+      "fee": 860,
+      "bio": "จักษุแพทย์เฉพาะทางจอตาและวุ้นตา (UCSF Retina Fellow)",
+      "boardCertifications": [
+        "Vitreoretinal Disease (Chulalongkorn Hospital)"
+      ],
+      "license": {
+        "issuer": "แพทยสภา",
+        "status": "ตรวจสอบได้",
+        "proofUrl": null
+      },
+      "availableSlots": []
+    },
+    {
+      "id": 9,
+      "name": "Dr. Passara Jongkhajornpong",
+      "specialty": "จักษุแพทย์ (กระจกตา/สายตาเอียง/เลสิก)",
+      "category": "ophthalmology",
+      "hospital": "Bangkok Hospital Headquarters",
+      "experienceYears": null,
+      "languages": [
+        "ไทย",
+        "English"
+      ],
+      "rating": 4.9,
+      "fee": 600,
+      "bio": "จักษุแพทย์เฉพาะทางกระจกตาและ Refractive Surgery",
+      "boardCertifications": [
+        "Cornea & Refractive Surgery (RCOPT)"
+      ],
+      "license": {
+        "issuer": "แพทยสภา",
+        "status": "ตรวจสอบได้",
+        "proofUrl": null
+      },
+      "availableSlots": []
+    },
+    {
+      "id": 10,
+      "name": "Dr. Manachai Nonpassopon",
+      "specialty": "จักษุแพทย์ (กระจกตา)",
+      "category": "ophthalmology",
+      "hospital": "Bangkok Hospital Headquarters",
+      "experienceYears": null,
+      "languages": [
+        "ไทย",
+        "English"
+      ],
+      "rating": 4.6,
+      "fee": 690,
+      "bio": "จักษุแพทย์เฉพาะทางกระจกตา (Illinois Eye and Ear Infirmary)",
+      "boardCertifications": [
+        "Cornea & Refractive Surgery (RCOPT)"
+      ],
+      "license": {
+        "issuer": "แพทยสภา",
+        "status": "ตรวจสอบได้",
+        "proofUrl": null
+      },
+      "availableSlots": []
+    },
+    {
+      "id": 11,
+      "name": "Dr. Jugchawin Kanokkantapong",
+      "specialty": "จักษุแพทย์",
+      "category": "ophthalmology",
+      "hospital": "Bangkok Eye Center (Bangkok Hospital)",
+      "experienceYears": null,
+      "languages": [
+        "ไทย",
+        "English"
+      ],
+      "rating": 4.5,
+      "fee": 600,
+      "bio": "จักษุแพทย์ ศูนย์ตา",
+      "boardCertifications": [],
+      "license": {
+        "issuer": "แพทยสภา",
+        "status": "ตรวจสอบได้",
+        "proofUrl": null
+      },
+      "availableSlots": []
+    },
+    {
+      "id": 12,
+      "name": "Dr. Suttiporn Janenawasin",
+      "specialty": "จิตแพทย์ (อารมณ์/ซึมเศร้า)",
+      "category": "psychiatry",
+      "hospital": "Bumrungrad International Hospital",
+      "experienceYears": null,
+      "languages": [
+        "ไทย",
+        "English",
+        "中文"
+      ],
+      "rating": 5,
+      "fee": 580,
+      "bio": "จิตแพทย์เฉพาะทางด้าน Mood Disorders (Stanford University, USA)",
+      "boardCertifications": [
+        "Diploma of the Thai Board of Psychiatry (1999)"
+      ],
+      "license": {
+        "issuer": "แพทยสภา",
+        "status": "ตรวจสอบได้",
+        "proofUrl": null
+      },
+      "availableSlots": []
+    },
+    {
+      "id": 13,
+      "name": "Prof. Dr. Alisa Wacharasindhu",
+      "specialty": "จิตแพทย์เด็กและวัยรุ่น",
+      "category": "psychiatry",
+      "hospital": "Bumrungrad International Hospital",
+      "experienceYears": null,
+      "languages": [
+        "ไทย",
+        "English"
+      ],
+      "rating": 4.5,
+      "fee": 800,
+      "bio": "ศ. จิตเวชเด็กและวัยรุ่น จุฬาฯ / FRCPsych (UK)",
+      "boardCertifications": [
+        "Fellowship of the Royal College of Psychiatrists (UK)"
+      ],
+      "license": {
+        "issuer": "แพทยสภา",
+        "status": "ตรวจสอบได้",
+        "proofUrl": null
+      },
+      "availableSlots": []
+    }
+  ],
+  "appointments": [
+    {
+      "userId": 1,
+      "doctorId": 2,
+      "date": "2025-08-31",
+      "time": "15:00",
+      "id": 1
+    },
+    {
+      "userId": 1,
+      "doctorId": "6",
+      "date": "2025-08-21",
+      "time": "18:11",
+      "id": 2
+    }
+  ]
+}
